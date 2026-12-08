@@ -1,0 +1,9 @@
+/* Links to rules outside this event issue (they open the published SSR) */
+.md-typeset a.rule-ref-ext { text-decoration: underline dashed; text-underline-offset: 3px; }
+.md-typeset a.rule-ref-ext::after { content: " ↗"; font-size: .8em; }
+/* Banner: limited distribution */
+.md-header::after {
+  content: "LIMITED DISTRIBUTION – WPFG 2027 ONLY"; position: absolute; right: 1rem; bottom: -1.4rem;
+  font-size: .55rem; font-weight: 700; letter-spacing: .05em; color: var(--nraa-navy, #131e35);
+  background: var(--nraa-gold, #ffcb05); padding: .1rem .5rem; border-radius: 0 0 4px 4px;
+}

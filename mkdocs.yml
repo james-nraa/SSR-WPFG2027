@@ -1,0 +1,81 @@
+site_name: NRAA SSR – WPFG 2027 Event Issue
+site_description: NRAA Standard Shooting Rules, event issue for the 2027 World Police & Fire Games, WARA Shooting Complex, Pinjar. Limited distribution.
+site_author: National Rifle Association of Australia
+copyright: "&copy; National Rifle Association of Australia 2026. Issued specifically for the 2027 World Police and Fire Games and associated WARA-approved preparation and practice at Pinjar. Not for broader NRAA implementation."
+
+repo_url: https://github.com/james-nraa/SSR-WPFG2027
+repo_name: james-nraa/SSR-WPFG2027
+edit_uri: edit/main/docs/
+
+# Readable straight from a folder or zip on a laptop at the range (no web server needed)
+use_directory_urls: false
+
+theme:
+  name: material
+  language: en
+  custom_dir: overrides
+  logo: assets/brand/nraa-badge.png
+  favicon: assets/brand/favicon.png
+  font:
+    text: Roboto
+    code: Roboto Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+extra_javascript:
+  - assets/js/rule-preview.js
+  - assets/js/pwa.js
+
+extra_css:
+  - assets/brand/nraa.css
+  - assets/ssr.css
+  - assets/event.css
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - admonition
+  - pymdownx.details
+  - toc:
+      permalink: "¶"
+      toc_depth: 3
+
+hooks:
+  - tools/hooks.py
+  - tools/pwa_hook.py
+
+plugins:
+  - search:
+      separator: '[\s\-]+|(?<!\d)\.(?!\d)'
+  - offline
+
+nav:
+  - Home: index.md
+  - WPFG 2027 event rules:
+      - "Chapter 2 – Safety – Applicable to All Disciplines": ssr/chapter-02-safety-applicable-to-all-disciplines.md
+      - "Chapter 16 – Precision Service Rifle": ssr/chapter-16-precision-service-rifle.md
+      - "Chapter 17 – Metal Plate Shooting": ssr/chapter-17-metal-plate-shooting.md
+      - "Chapter 18 – Run-Sheets for SR and PSR": ssr/chapter-18-run-sheets-for-use-in-service-rifle-and-precision-service-rifle.md
+  - Authorisation: authorisation.md
