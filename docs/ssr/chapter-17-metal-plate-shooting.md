@@ -46,7 +46,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="17.2.1.2" href="#17.2.1.2" data-depth="3">17.2.1.2</a> Words of command at Rule 2.8 are permitted for use.
 
-<a class="rule-num" id="17.2.1.3" href="#17.2.1.3" data-depth="3">17.2.1.3</a> Muzzles Brakes are permitted, subject to approval by the competition controlling body/range controlling body and provided they are allowed under the RSO or Police Range Approval.
+<a class="rule-num" id="17.2.1.3" href="#17.2.1.3" data-depth="3">17.2.1.3</a> Muzzle brakes are permitted, subject to approval by the competition controlling body/range controlling body and provided they are allowed under the RSO or Police Range Approval.
 
 <a class="rule-num" id="17.2.1.4" href="#17.2.1.4" data-depth="3">17.2.1.4</a> Magazines are permitted for use. If the number of shots in a given match exceed the capacity of the magazine, additional magazines sufficient to complete the stage are permitted.
 
@@ -56,13 +56,13 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="17.2.4" href="#17.2.4" data-depth="2">17.2.4</a> Competitors are responsible for their own rifle, ammunition and equipment (as per these SSR) and no allowance or re-shoots will be allowed for defective rifles or ammunition, or for any other malfunction of the firer’s equipment. A firer may clear stoppages or malfunctions, and may reload rounds which have been ejected or dropped, if all safety requirements and event conditions have been met.
 
-<a class="rule-num" id="17.2.5" href="#17.2.5" data-depth="2">17.2.5</a> Unauthorised Discharge. An unauthorised discharge is defined as any round that is fired by a competitor that is not under a fire control order, ‘Watch and Shoot’ or ‘Watch, Move and Shoot’ from the CRO/RO or after the ‘Unload’ order has been given. In the event of an unauthorised discharge the competitor will be disqualified from the remainder of the match.
+<a class="rule-num" id="17.2.5" href="#17.2.5" data-depth="2">17.2.5</a> Unauthorised Discharge. An unauthorised discharge is defined as any round that is fired by a competitor that is not under one of the fire-control commands at Rules 2.8.7 to 2.8.11 (***WATCH AND SHOOT***, ***STANDBY AND SHOOT***, ***WATCH, MOVE AND SHOOT***, ***STANDBY, MOVE AND SHOOT*** or ***GO ON***) from the CRO/RO, or after the ***UNLOAD*** order has been given. In the event of an unauthorised discharge the competitor will be disqualified from the remainder of the match.
 
 <a class="rule-num" id="17.2.6" href="#17.2.6" data-depth="2">17.2.6</a> Scorers/spotters are to assist the RO in verifying competitor rifle states and clearance as per Rule 1.4.2.2.
 
 ## 17.3 Shooting Positions { #17.3 }
 
-<a class="rule-num" id="17.3.1" href="#17.3.1" data-depth="2">17.3.1</a> To be conducted in the positions described at Rule 2.11.3. Note - only prone or a supported position maybe used beyond 700yds (640m) to 1000yds IAW Rule 2.11.4 if utilising an LDA Range. If the range being used has a FDA template, then the police range approval should be consulted for any position/cone of fire restrictions.
+<a class="rule-num" id="17.3.1" href="#17.3.1" data-depth="2">17.3.1</a> To be conducted in the positions described at Rule 2.11.3. Note - only prone or a supported position may be used beyond 700yds (640m) to 1000yds IAW Rule 2.11.4 if utilising an LDA Range. If the range being used has a FDA template, then the police range approval should be consulted for any position/cone of fire restrictions.
 
 <a class="rule-num" id="17.3.2" href="#17.3.2" data-depth="2">17.3.2</a> If the competitor is suffering from a physical disability that precludes firing from the designated position, the competitor is to be allowed to fire the match from the shooting position of the next higher degree of difficulty provided that the position is allowed to be used on the range and the disability does not affect safe handling of the rifle (see also Rule 2.11.6):
 
@@ -86,17 +86,21 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="17.5.1.1" href="#17.5.1.1" data-depth="3">17.5.1.1</a> Competitors are required to use the same rifle for all matches. If a rifle becomes unserviceable because of mechanical failure or for safety reasons, a competitor may with the permission of the CRO/RO use another rifle. No allowance will be made for misfires or jams, due to a defect or breakage in either the rifle, magazine or if caused by the action of the competitor.
 
-<a class="rule-num" id="17.5.2" href="#17.5.2" data-depth="2">17.5.2</a> Chronographs and other electronic aides are not permitted in competitions.
+<a class="rule-num" id="17.5.2" href="#17.5.2" data-depth="2">17.5.2</a> Chronographs and other electronic aids are not permitted in competitions.
 
 ## 17.6 Slings And Rests { #17.6 }
 
-<a class="rule-num" id="17.6.1" href="#17.6.1" data-depth="2">17.6.1</a> Rests and slings maybe used in accordance with Rule 16.6.
+<a class="rule-num" id="17.6.1" href="#17.6.1" data-depth="2">17.6.1</a> Rests and slings may be used in accordance with Rule 16.6.
 
 <a class="rule-num" id="17.6.1.1" href="#17.6.1.1" data-depth="3">17.6.1.1</a> Where FP conditions are that the ground is unstable to ensure the bipod remains stable the convening body may permit the bipod to rest on a rectangular shaped piece of carpet or similarly flexible matting not exceeding 50mm (2 inches) wider than the extended maximum width of the bipod feet. Not be more than 30cm (12 inches) front to rear and not more than 10mm (3/8” inch) in thickness.
 
 <a class="rule-num" id="17.6.2" href="#17.6.2" data-depth="2">17.6.2</a> Where the equipment class does not permit bipods, Prone unsupported is the default firing position. SO and IC may Magazine rest as per Rule 16.6.6.
 
 <a class="rule-num" id="17.6.3" href="#17.6.3" data-depth="2">17.6.3</a> Run-Down Falling Plate. Rests are not permitted in Run-Down falling plate.
+
+!!! question "Open question for the Rules Committee"
+    Say whether bipods count as rests for Run-Down Falling Plate.
+
 
 ## 17.7 Ammunition { #17.7 }
 
@@ -112,7 +116,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 ## 17.10 Targets And Scoring { #17.10 }
 
-<a class="rule-num" id="17.10.1" href="#17.10.1" data-depth="2">17.10.1</a> There are two type of MPS shooting approved in these SSR:
+<a class="rule-num" id="17.10.1" href="#17.10.1" data-depth="2">17.10.1</a> There are two types of MPS shooting approved in these SSR:
 
 <a class="rule-num" id="17.10.1.1" href="#17.10.1.1" data-depth="3">17.10.1.1</a> Deliberate Metal Plate (Including Hanging Plates). In this type of shooting, competitors will shoot at a sized plate (corresponding to the distance being shot) from a static position; and
 
@@ -137,14 +141,18 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="17.10.3.2" href="#17.10.3.2" data-depth="3">17.10.3.2</a> Rimfire Metal Plate:
 
+!!! question "Open question for the Rules Committee"
+    Rule 17.11.1.1.6 allows rimfire at 300 yds/m, but this table has no plate size for 300 m. Add a 300 m row or remove the distance.
+
+
 |  | Standard Plate Size | Colour | MIL | Master Plate Size | Colour | MIL |
 |---|---|---|---|---|---|---|
-| 50m | 30mm | White | 0.6 | 20mm | Red/Orange | 0.3 |
+| 50m | 30mm | White | 0.6 | 20mm | Red/Orange | 0.4 |
 | 75m | 40mm | White | 0.53 | 30mm | Red/Orange | 0.4 |
 | 100m | 100mm | White | 1 | 40mm | Red/Orange | 0.4 |
 | 150m | 150mm | White | 1 | 100mm | Red/Orange | 0.67 |
 | 200m | 300mm | White | 1.5 | 150mm | Red/Orange | 0.75 |
-| Notes: | 1.Plates should be round. If placed on the ground - a base maybe affixed.<br>2.See Para 17.10.5.<br>3.To increase difficulty, smaller sized plates may be used; for example at 300m, 200m sized plates could be used.<br>4.Use of Master Plates is optional. |  |  |  |  |  |
+| Notes: | 1.Plates should be round. If placed on the ground - a base maybe affixed.<br>2.See Para 17.10.5.<br>3.To increase difficulty, smaller sized plates may be used.<br>4.Use of Master Plates is optional. |  |  |  |  |  |
 
 <a class="rule-num" id="17.10.4" href="#17.10.4" data-depth="2">17.10.4</a> Metal Plate Thickness:
 
@@ -152,9 +160,13 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="17.10.4.2" href="#17.10.4.2" data-depth="3">17.10.4.2</a> Centrefire: Minimum 9.53mm of AR550.
 
+!!! question "Open question for the Rules Committee"
+    Rimfire plates are AR500 and centrefire AR550. Confirm the different steel grades are intended.
+
+
 <a class="rule-num" id="17.10.4.3" href="#17.10.4.3" data-depth="3">17.10.4.3</a> Refer to: https://sssfonline.org/wp-content/uploads/2020/03/Steel-Resource-Guide-Ltr.pdf
 
-<a class="rule-num" id="17.10.4.4" href="#17.10.4.4" data-depth="3">17.10.4.4</a> h t t p s : / / w w w . e n e r g y . g o v / s i t e s / p r o d / f i l e s / 2 0 1 3 / 0 5 / f 1 / June_2012_Bullet_Trap_and_Steel_Target.pdf.
+<a class="rule-num" id="17.10.4.4" href="#17.10.4.4" data-depth="3">17.10.4.4</a> https://www.energy.gov/sites/prod/files/2013/05/f1/June_2012_Bullet_Trap_and_Steel_Target.pdf
 
 <a class="rule-num" id="17.10.5" href="#17.10.5" data-depth="2">17.10.5</a> Range Layout. To be designed by the organising body in accordance with the Police Range Approval and/or Range Standing Orders.
 
@@ -162,7 +174,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="17.10.5.2" href="#17.10.5.2" data-depth="3">17.10.5.2</a> If suspending plates (Hanging plates), the frame should be made of penetrable material. The material used to hang the plates should also be penetrable (ie not steel chain).
 
-<a class="rule-num" id="17.10.5.3" href="#17.10.5.3" data-depth="3">17.10.5.3</a> For Run-down falling plates or metal plates paced on the ground (with a base), ideally they should be placed in front of the mantlet.
+<a class="rule-num" id="17.10.5.3" href="#17.10.5.3" data-depth="3">17.10.5.3</a> For Run-down falling plates or metal plates placed on the ground (with a base), ideally they should be placed in front of the mantlet.
 
 <a class="rule-num" id="17.10.6" href="#17.10.6" data-depth="2">17.10.6</a> Scoring:
 
@@ -170,10 +182,10 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 |---|---|---|---|
 | Falling Plate: |  |  |  |
 |  | Hit | 1 |  |
-|  | Master Plate Hit | 2 | Optional for use. Only to be shot at after over plates have been hit/knocked over. |
+|  | Master Plate Hit | 2 | Optional for use. Only to be shot at after the other plates have been hit/knocked over. |
 |  | Miss | 0 | Ricochet not to count. |
 | Run-Down Falling Plate: |  |  |  |
-|  | Run-down falling plate is calculated on fasted time by the competitor or team.<br>Time commences on the ‘Movement Signal’ and ceases when all plates have been knocked over. A team may win if they have knocked over the most plates in the shortest period of time. |  |  |
+|  | Run-down falling plate is calculated on fastest time by the competitor or team.<br>Time commences on the ‘Movement Signal’ and ceases when all plates have been knocked over. A team may win if they have knocked over the most plates in the shortest period of time. |  |  |
 
 <a class="rule-num" id="17.10.6.1" href="#17.10.6.1" data-depth="3">17.10.6.1</a> Scoring Issues:
 
@@ -189,7 +201,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="17.11.1" href="#17.11.1" data-depth="2">17.11.1</a> Deliberate Metal Plate. Distances permitted for use:
 
-<a class="rule-num" id="17.11.1.1" href="#17.11.1.1" data-depth="3">17.11.1.1</a> Distances Rimfire. MPS may be shot at the following distances, with corresponding plate sizes (Appendix E) to be used:
+<a class="rule-num" id="17.11.1.1" href="#17.11.1.1" data-depth="3">17.11.1.1</a> Distances Rimfire. MPS may be shot at the following distances, with corresponding plate sizes (Rule 17.10.3.2) to be used:
 
 <a class="rule-num" id="17.11.1.1.1" href="#17.11.1.1.1" data-depth="4">17.11.1.1.1</a> 50yds/m.
 
@@ -260,7 +272,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 | Single Plate | 9 seconds | 6 Seconds | 1 Rd + 1 Rd |
 | Array of 5 Plates | 45 seconds | 30 Seconds | 5 Rds + 1 Rd |
 | Magazine Change | 10 Seconds | 6 Seconds | N/A |
-| Note: The Controlling body may use as many plates as so desired, including magazine changes. The time allowance should be calculated using using this table and the number of plates to be used.<br>Ammunition should also be correspondingly calculated as per Rule 17.11.5. |  |  |  |
+| Note: The Controlling body may use as many plates as so desired, including magazine changes. The time allowance should be calculated using this table and the number of plates to be used.<br>Ammunition should also be correspondingly calculated as per Rule 17.11.5. |  |  |  |
 
 ## 17.12 Course Of Fire { #17.12 }
 

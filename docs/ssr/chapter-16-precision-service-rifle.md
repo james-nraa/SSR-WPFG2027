@@ -32,7 +32,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.2.1.4.1" href="#16.2.1.4.1" data-depth="4">16.2.1.4.1</a> Magazines and charger clips may be pre-charged but must not be inserted in the rifle until the order to do so has been given. No normally detached magazine may be inserted into a rifle, nor may a charger clip placed in a charger guide until the CRO/RO has given the order to LOAD.
 
-<a class="rule-num" id="16.2.1.5" href="#16.2.1.5" data-depth="3">16.2.1.5</a> Muzzles Brakes are permitted, subject to approval by the competition controlling body/range controlling body and provided they are allowed under the RSO or Police Range Approval.
+<a class="rule-num" id="16.2.1.5" href="#16.2.1.5" data-depth="3">16.2.1.5</a> Muzzle brakes are permitted, subject to approval by the competition controlling body/range controlling body and provided they are allowed under the RSO or Police Range Approval.
 
 <a class="rule-num" id="16.2.1.6" href="#16.2.1.6" data-depth="3">16.2.1.6</a> The bolt must not be closed (or opened after being closed) on a live round if the barrel is elevated at more than 70 mils (approximately 4°) above the horizontal. In practice this means that when closing or opening the bolt with a live round in the chamber the barrel shall be horizontal and laterally aligned within the target lane.
 
@@ -40,13 +40,13 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.2.2" href="#16.2.2" data-depth="2">16.2.2</a> Competitors are responsible for their own rifle, ammunition and equipment (as per these Rules) and no allowance or re-shoots will be allowed for defective rifles or ammunition, or for any other malfunction of the firer’s equipment. A firer may clear stoppages or malfunctions, and may reload rounds which have been ejected or dropped, if all safety requirements and event conditions have been met.
 
-<a class="rule-num" id="16.2.3" href="#16.2.3" data-depth="2">16.2.3</a> Unauthorised Discharge. An unauthorised discharge is defined as any round that is fired by a competitor that is not under a fire control order, ‘Watch and Shoot’ or ‘Watch, Move and Shoot’ from the RO or after the ‘Unload’ order has been given. In the event of an unauthorised discharge the competitor will be disqualified from the remainder of the match.
+<a class="rule-num" id="16.2.3" href="#16.2.3" data-depth="2">16.2.3</a> Unauthorised Discharge. An unauthorised discharge is defined as any round that is fired by a competitor that is not under one of the fire-control commands at Rules 2.8.7 to 2.8.11 (***WATCH AND SHOOT***, ***STANDBY AND SHOOT***, ***WATCH, MOVE AND SHOOT***, ***STANDBY, MOVE AND SHOOT*** or ***GO ON***) from the RO, or after the ***UNLOAD*** order has been given. In the event of an unauthorised discharge the competitor will be disqualified from the remainder of the match.
 
 <a class="rule-num" id="16.2.4" href="#16.2.4" data-depth="2">16.2.4</a> Scorers/spotters are to assist the RO in verifying competitor rifle states and clearance as per Rule 1.4.2.2.
 
 ## 16.3 Shooting Position { #16.3 }
 
-<a class="rule-num" id="16.3.1" href="#16.3.1" data-depth="2">16.3.1</a> To be conducted in multiple positions. Refer to Rule 2.10.3.
+<a class="rule-num" id="16.3.1" href="#16.3.1" data-depth="2">16.3.1</a> To be conducted in multiple positions. Refer to Rule 2.11.3.
 
 <a class="rule-num" id="16.3.2" href="#16.3.2" data-depth="2">16.3.2</a> Additional positions permitted for use in addition to Rule 2.11.3 are:
 
@@ -57,6 +57,10 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 <a class="rule-num" id="16.3.2.3" href="#16.3.2.3" data-depth="3">16.3.2.3</a> Barricade Assist Position - BAP. Specifically constructed wall type barricades, and objects (man-made or natural). Barricades can be placed on the firing point in the firer’s lane, making the firer adopt alternative firing positions as the barricades and match instructions dictate. A sling, if fitted, may be used as an aid to steadying the rifle. The butt of the rifle is to be placed against the shoulder. The rifle is to be held with both hands, thereby maintaining complete control.
 
 <a class="rule-num" id="16.3.2.4" href="#16.3.2.4" data-depth="3">16.3.2.4</a> Transitioning. Transitioning usually occurs during a match when the practice has two different firing positions eg: firing a Deliberate 5 round match from Prone Unsupported to a 5 round Snap match in the Prone Supported position. During this time the rifle should remain pointing at the Target, with an empty case in the Chamber and ***SAFE*** applied and the finger away from the trigger guard.
+
+!!! question "Open question for the Rules Committee"
+    See Rule 2.11.3.8, which says the bolt is to the rear while transitioning. Choose one rifle condition for both rules.
+
 
 <a class="rule-num" id="16.3.2.5" href="#16.3.2.5" data-depth="3">16.3.2.5</a> Prone.
 
@@ -90,7 +94,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.4.1" href="#16.4.1" data-depth="2">16.4.1</a> PSR will not have Grades.
 
-<a class="rule-num" id="16.4.2" href="#16.4.2" data-depth="2">16.4.2</a> PSR consists of four subordinate Classes which is based on the type of rifle used:
+<a class="rule-num" id="16.4.2" href="#16.4.2" data-depth="2">16.4.2</a> PSR consists of six subordinate Classes which is based on the type of rifle used:
 
 <a class="rule-num" id="16.4.2.1" href="#16.4.2.1" data-depth="3">16.4.2.1</a> Open Class (OP);
 
@@ -128,9 +132,9 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.5.9.2" href="#16.5.9.2" data-depth="3">16.5.9.2</a> NATO & SO: Rifle must be chambered for cartridges in 7.62mm x 51mm NATO (or .308W), or the 5.56mm x 45mm NATO (or .223 REM).
 
-<a class="rule-num" id="16.5.10" href="#16.5.10" data-depth="2">16.5.10</a> HC: Rifle must be chambered for cartridges in either .303 British or 7.62mm x 51mm NATO (or .308W).
+<a class="rule-num" id="16.5.9.3" href="#16.5.9.3" data-depth="3">16.5.9.3</a> HC: Rifle must be chambered for cartridges in either .303 British or 7.62mm x 51mm NATO (or .308W).
 
-<a class="rule-num" id="16.5.10.1" href="#16.5.10.1" data-depth="3">16.5.10.1</a> RF. Rifles chambered in 22LR only.
+<a class="rule-num" id="16.5.9.4" href="#16.5.9.4" data-depth="3">16.5.9.4</a> RF: Rifles chambered in 22LR only.
 
 <a class="rule-num" id="16.5.11" href="#16.5.11" data-depth="2">16.5.11</a> Trigger Pull/Weight. Triggers will be manually operated. Electronic or set and "release" triggers are not permitted. Triggers must be safe and conform to the requirements of Rule 2.6.8. [Sear engagement rule].
 
@@ -262,7 +266,7 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.9.12" href="#16.9.12" data-depth="2">16.9.12</a> Communication Devices. Communication devices for competitors are not permitted.
 
-<a class="rule-num" id="16.9.13" href="#16.9.13" data-depth="2">16.9.13</a> Hearing Protection. Hearing protection is mandatory for all competitors and range staff whilst on the FP. It is recommended that competitors, range staff and observers, wear appropriate hearing protection whilst in the vicinity of the FP or in the butts.
+<a class="rule-num" id="16.9.13" href="#16.9.13" data-depth="2">16.9.13</a> [Not used: duplicated Rule 16.9.7.]
 
 <a class="rule-num" id="16.9.14" href="#16.9.14" data-depth="2">16.9.14</a> Aids to Vision. Safety glasses, prescription spectacles, contact lenses, and sunglasses with conventional frames are permitted at all times. Specialist shooting glasses/monocles are not permitted . Any eye wear with coloured (Clarifying lenses) and/or utilises sight blinkers, side blinds, apertures, sighting aids or any device that is clearly attached to the lens is not permitted.
 
@@ -272,9 +276,13 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.10.1.1" href="#16.10.1.1" data-depth="3">16.10.1.1</a> Each competitor is permitted to have only one rifle inspected for the competition and the serial number of the rifle is to be recorded by the competition controlling body. If that inspected rifle fails or becomes unserviceable in the eyes of the RO or a suitably qualified or knowledgeable adjudicator from the competition controlling body, then, and only then, will the competitor be allowed to use
 
+!!! question "Open question for the Rules Committee"
+    This rule stops mid-sentence ("…will the competitor be allowed to use"). Suggested ending: "…to use a replacement rifle, which must also be inspected and its serial number recorded."
+
+
 <a class="rule-num" id="16.10.1.2" href="#16.10.1.2" data-depth="3">16.10.1.2</a> Illegal Modification of Rifle. If any illegal modification, defined as any modification/addition, which has the potential to change the class of a rifle, to a rifle, is found after the competitor has fired a match, the score will be forfeit and an adjudication made by the CRO and/or the competition controlling body as to disqualification.
 
-<a class="rule-num" id="16.10.2" href="#16.10.2" data-depth="2">16.10.2</a> Safety Catches. Safety catch must be fitted and must be fully functional and capable of preventing a cocked firing from falling during all reasonable bumps, knocks and possible drops within the feasibility of the Match design. This may be tested on an unloaded rifle by closing the bolt on an empty chamber and applying the safety catch. The Safety catch should not become disengaged without deliberate effort, and must be capable of retaining the firing pin after having the heal of the butt tapped on the ground sharply from a height of 15cm.
+<a class="rule-num" id="16.10.2" href="#16.10.2" data-depth="2">16.10.2</a> Safety Catches. Safety catch must be fitted and must be fully functional and capable of preventing a cocked firing pin from falling during all reasonable bumps, knocks and possible drops within the feasibility of the Match design. This may be tested on an unloaded rifle by closing the bolt on an empty chamber and applying the safety catch. The Safety catch should not become disengaged without deliberate effort, and must be capable of retaining the firing pin after having the heel of the butt tapped on the ground sharply from a height of 15cm.
 
 <a class="rule-num" id="16.10.3" href="#16.10.3" data-depth="2">16.10.3</a> Trigger Testing. Trigger testing may take place during equipment Scrutineering before a match, or at any time deemed convenient by the competition controlling body. If a rifle fails the test, the competitor is to surrender the rifle into the possession of the RO who is to retest the trigger with the competitor present as a witness to the test after the rifle cools down. If the trigger still fails, the competitor will be placed into OPEN division if the trigger weight is above 500 grams. In the event of an appeal, the competitor is not to use that rifle until the appeal has been dealt with. The competitor may use an alternative rifle pending the completion of the appeal process. If the appeal is upheld, the points forfeited will be reinstated.
 
@@ -282,9 +290,9 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.11.1" href="#16.11.1" data-depth="2">16.11.1</a> Targets and scoring shall be SR:
 
-<a class="rule-num" id="16.11.1.1" href="#16.11.1.1" data-depth="3">16.11.1.1</a> Scoring: Refer to Chapter 6 and Appendix D.
+<a class="rule-num" id="16.11.1.1" href="#16.11.1.1" data-depth="3">16.11.1.1</a> Scoring: Refer to Rule 5.8 (Marking and Scoring – Service Shooting).
 
-<a class="rule-num" id="16.11.1.2" href="#16.11.1.2" data-depth="3">16.11.1.2</a> Targets: Refer to Chapter 6.
+<a class="rule-num" id="16.11.1.2" href="#16.11.1.2" data-depth="3">16.11.1.2</a> Targets: Refer to Chapter 6 and Appendix D.
 
 ## 16.12 Match Conditions / Conduct Of Shooting { #16.12 }
 
@@ -304,9 +312,9 @@ LIMITED LIMITED DISTRIBUTION DISTRIBUTION CHAPTER CHAPTER - - NOT NOT FOR FOR WI
 
 <a class="rule-num" id="16.12.5.1" href="#16.12.5.1" data-depth="3">16.12.5.1</a> In any match, the competitor is only to fire the prescribed number of rounds as outlined in the match conditions. A fired round is defined as any round fired by the competitor whereby the projectile leaves the barrel. Refer Appendix D.
 
-<a class="rule-num" id="16.12.6" href="#16.12.6" data-depth="2">16.12.6</a> Dangerous Conduct. For any dangerous conduct, e.g., unauthorised discharge, the competitor will be immediately stopped from firing any more rounds by the RO and will be ordered to 'UNLOAD' and 'INSPECT FIREARMS'. The competitor may be disqualified accordance with Rule 2.15 and 3.24.
+<a class="rule-num" id="16.12.6" href="#16.12.6" data-depth="2">16.12.6</a> Dangerous Conduct. For any dangerous conduct, e.g., unauthorised discharge, the competitor will be immediately stopped from firing any more rounds by the RO and will be ordered to ***UNLOAD SHOW CLEAR*** (Rule 2.8.15). The competitor may be disqualified in accordance with Rules 2.15 and 3.24.
 
-<a class="rule-num" id="16.12.7" href="#16.12.7" data-depth="2">16.12.7</a> Disturbance. No person is to make any superfluous noise or gestures which may disturb or affect a competitor. Competitors who wish to make a protest about the conduct of the match, or match conditions, are to make it if at all possible before the match has started and are to indicate their intention to the CRO/RO. If the competitor has a protest during the conduct of the match, the competitor is to weigh up his/her options as to a successful protest and to continue firing if at all possible. At the completion of the match and upon the call from the CRO/RO, ‘Are there any protests’, the competitor is to make themselves known and identify the nature of the protest as per Rule 3.21.
+<a class="rule-num" id="16.12.7" href="#16.12.7" data-depth="2">16.12.7</a> Disturbance. No person is to make any superfluous noise or gestures which may disturb or affect a competitor. Competitors who wish to make a protest about the conduct of the match, or match conditions, are to make it if at all possible before the match has started and are to indicate their intention to the CRO/RO. If the competitor has a protest during the conduct of the match, the competitor is to weigh up their options as to a successful protest and to continue firing if at all possible. At the completion of the match and upon the call from the CRO/RO, ‘Are there any protests’, the competitor is to make themselves known and identify the nature of the protest as per Rule 3.21.
 
 <a class="rule-num" id="16.12.8" href="#16.12.8" data-depth="2">16.12.8</a> Misfires, Jams and Breakages. Competitors are required to use the same rifle for all matches. Where a rifle becomes unserviceable because of mechanical failure or for safety reasons, verified by the CRO/RO or a knowledgeable adjudicator from the competition controlling body, a competitor may with the permission of the CRO/RO, use another rifle. No allowance will be given for a misfired round or jams due to a defect or breakage in either the rifle or magazine, or any action caused by the competitor.
 

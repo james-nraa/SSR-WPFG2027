@@ -144,7 +144,7 @@ part: "Part 1 — Safety and Control of Competitions"
 
 ## 2.8 Range Commands For Use In Service Rifle / Precision Service Rifle / Field Class { #2.8 }
 
-<a class="rule-num" id="2.8.1" href="#2.8.1" data-depth="2">2.8.1</a> These Range Commands are only for use in Part 3 Service Shooting and Part 4 Field Class subordinate disciplines only.
+<a class="rule-num" id="2.8.1" href="#2.8.1" data-depth="2">2.8.1</a> These Range Commands are only for use in Part 3 Service Shooting and Part 4 Field Class subordinate disciplines. For those disciplines they replace the commands at Rule 2.7 where the two differ (for example ***UNLOAD*** and ***CEASE FIRE***).
 
 <a class="rule-num" id="2.8.2" href="#2.8.2" data-depth="2">2.8.2</a> ***FLAGS OUT – BOLTS FORWARD***. On the command ***FLAGS OUT–BOLTS FORWARD*** the competitor is to remove chamber flag (or safety block), shoulder the rifle and after ensuring the chamber is clear with the muzzle aimed at the backstop. Close and fire the action. Where mechanically possible, the competitor is to apply ***SAFE***.
 
@@ -154,15 +154,15 @@ part: "Part 1 — Safety and Control of Competitions"
 
 <a class="rule-num" id="2.8.4" href="#2.8.4" data-depth="2">2.8.4</a> ***ACTION***. On the command ***ACTION***, with the muzzle pointed at the stop butt, competitors are to chamber a round and apply ***SAFE***. The rifle is to be in the shoulder whilst chambering a round/ cartridge. The trigger finger is to be kept outside the trigger guard.
 
-<a class="rule-num" id="2.8.5" href="#2.8.5" data-depth="2">2.8.5</a> ***IS THERE ANYONE NOT READY?*** On the call ***IS ANYBODY NOT READY?*** ROs will pause and await any competitors response of ***NOT READY***.
+<a class="rule-num" id="2.8.5" href="#2.8.5" data-depth="2">2.8.5</a> ***IS ANYBODY NOT READY?*** On the call ***IS ANYBODY NOT READY?*** ROs will pause and await any competitors response of ***NOT READY***.
 
-<a class="rule-num" id="2.8.5.1" href="#2.8.5.1" data-depth="3">2.8.5.1</a> If ***NOT READY*** is called by any competitor. The RO will Acknowledge by communicating ***NOT*** ***READY CALLED*** to the entire firing point. The competitor will then be afforded time to rectify the situation. Once satisfied, the RO will once again call ***IS ANYONE NOT READY?***
+<a class="rule-num" id="2.8.5.1" href="#2.8.5.1" data-depth="3">2.8.5.1</a> If ***NOT READY*** is called by any competitor. The RO will Acknowledge by communicating ***NOT READY CALLED*** to the entire firing point. The competitor will then be afforded time to rectify the situation. Once satisfied, the RO will once again call ***IS ANYBODY NOT READY?***
 
 <a class="rule-num" id="2.8.5.2" href="#2.8.5.2" data-depth="3">2.8.5.2</a> If no calls of ***NOT READY*** are made, the command to commence the serial will then be given.
 
 <a class="rule-num" id="2.8.6" href="#2.8.6" data-depth="2">2.8.6</a> ***IS ANYBODY NOT PREPARED TO MOVE?*** On the call ***IS ANYBODY NOT PREPARED TO*** ***MOVE?*** ROs will pause and await any competitors response of ***NOT READY***.
 
-<a class="rule-num" id="2.8.6.1" href="#2.8.6.1" data-depth="3">2.8.6.1</a> If ***NOT READY*** is called by any competitor. The RO will Acknowledge by communicating ***NOT*** ***READY CALLED*** to the entire firing point. The competitor will then be afforded time to rectify the situation. Once satisfied, the RO will once again call ***IS ANYONE NOT PREPARED TO*** ***MOVE?***
+<a class="rule-num" id="2.8.6.1" href="#2.8.6.1" data-depth="3">2.8.6.1</a> If ***NOT READY*** is called by any competitor. The RO will Acknowledge by communicating ***NOT READY CALLED*** to the entire firing point. The competitor will then be afforded time to rectify the situation. Once satisfied, the RO will once again call ***IS ANYBODY NOT PREPARED TO MOVE?***
 
 <a class="rule-num" id="2.8.6.2" href="#2.8.6.2" data-depth="3">2.8.6.2</a> If no calls of ***NOT READY*** are made, the command to commence the serial will then be given.
 
@@ -186,12 +186,16 @@ part: "Part 1 — Safety and Control of Competitions"
 
 <a class="rule-num" id="2.8.15" href="#2.8.15" data-depth="2">2.8.15</a> ***UNLOAD SHOW CLEAR***. On the command ***UNLOAD SHOW CLEAR***, Competitors will conduct an UNLOAD. Emptying the magazine by removing it (where detachable by design) or ejecting remaining rounds. The competitor is to remove the bolt and present the rifle and magazine for visual inspection by the range safety staff. If not possible, the action is to be in the open position for inspection by the RO. The RO will each independently inspect the chamber and the magazine of the rifle, thereby ensuring that both are clear of any live rounds/cartridges or empty cases. Once inspected, each safety officer will audibly declare each competitor’s rifle ‘Clear’ before proceeding to the next competitor. An ECI must be inserted post inspection by the RO. The RO will then announce ‘Clear to Remove’ which means that competitors can retire from the FP.
 
-<a class="rule-num" id="2.8.16" href="#2.8.16" data-depth="2">2.8.16</a> The firearm weapon states for Part 3 and Part 4 Disciplines are:
+!!! question "Open question for the Rules Committee"
+    Inspection at ***UNLOAD SHOW CLEAR*** is by the RO. SSR V2.0 (Rule 2.7.3.9, ***INSPECT FIREARMS***) required two safety officers working from opposite ends of the line, with ***CLEAR TO REMOVE*** given only when they met. Confirm the single-RO inspection is intended, given the 1 RO per 5 competitors ratio for PSR (Rule 2.4.1.2).
+
+
+<a class="rule-num" id="2.8.16" href="#2.8.16" data-depth="2">2.8.16</a> The rifle conditions for Part 3 and Part 4 Disciplines are:
 
 | Rifle Condition | Application | Definition |
 |---|---|---|
 | Unload - Show Clear | Clearing the firing point ready for competitors to remove. | No rounds in the magazine (where detachable by design, magazine removed). No rounds in the chamber, bolt removed.<br>After inspection by the RO, ECI Inserted. |
-| Unload | Used to make the firing point safe and/or to return all competitors to the same mechanical state while there is a break in firing, but further firing is expected.<br>E.g. upon competition of an individual serial. | No rounds in the magazine (where detachable by design, magazine removed). Bolts closed on an empty chamber and the action fired (easing springs) under the supervision of<br>RO.<br>Safety Catches Applied/On. |
+| Unload | Used to make the firing point safe and/or to return all competitors to the same mechanical state while there is a break in firing, but further firing is expected.<br>E.g. upon completion of an individual serial. | No rounds in the magazine (where detachable by design, magazine removed). Bolts closed on an empty chamber and the action fired (easing springs) under the supervision of<br>RO.<br>Safety Catches Applied/On. |
 | Load | To prepare firers for the upcoming serial, however remaining in a safe condition for movement of the firer if required.<br>E.g. Run down serials, or in preparation for the ACTION command. | Safety Catch Applied/On.<br>Rounds in the magazines.<br>Magazine fitted. Bolts closed on an empty chamber and the action fired (easing springs) under the supervision of a RO. |
 | Action | To bring firers to a ready condition for the immediate commencement of a serial. Any movement of a firer in the Action condition is limited to the confines of the immediate firing point and lane.<br>E.g. Moving from standing to kneeling, and is not for movement between firing points | Rounds in the magazine.<br>Magazine fitted. Action cocked, with a round in the chamber.<br>Safety Catches Applied/On. |
 | Instant | No command is issued for the adoption of this state. Firers only adopt this state during the conduct of a serial after immediate authorisation to fire has been issued via<br>- WATCH/STANDBY AND SHOOT or GO ON. | Rounds in the magazine, round in the chamber, bolts closed.<br>Safety Catch NOT Applied/Off.<br>Aimed within the target and lane limits. |
@@ -242,7 +246,7 @@ part: "Part 1 — Safety and Control of Competitions"
 
 <a class="rule-num" id="2.11.2.1.1" href="#2.11.2.1.1" data-depth="4">2.11.2.1.1</a> TR: The butt plate of the rifle must be placed against the shoulder or upper arm and all parts of the rifle and sling and of the arms below the elbow, including clothing, must be visibly clear of the ground and of all other objects. It is not permitted to rest the rifle's pistol grip (or magazine if permitted and fitted) on the ground, the inside of the elbow or upper arm, or on the sling.
 
-<a class="rule-num" id="2.11.2.1.2" href="#2.11.2.1.2" data-depth="4">2.11.2.1.2</a> FClass: The prone position with rests as permitted in Part 2 the applicable discipline chapter. While the competitor must present himself to the rifle in the normal prone position it is not a requirement for the butt plate to be placed in the shoulder.
+<a class="rule-num" id="2.11.2.1.2" href="#2.11.2.1.2" data-depth="4">2.11.2.1.2</a> FClass: The prone position with rests as permitted in Part 2 the applicable discipline chapter. While the competitor must present themselves to the rifle in the normal prone position it is not a requirement for the butt plate to be placed in the shoulder.
 
 <a class="rule-num" id="2.11.2.1.3" href="#2.11.2.1.3" data-depth="4">2.11.2.1.3</a> Bench. In Benchrest matches or use of Bench for TR, the bench position may be used. Different rests are permitted to be used and are specified in the applicable discipline chapter. See also Rule 2.11.7.
 
@@ -263,6 +267,10 @@ part: "Part 1 — Safety and Control of Competitions"
 <a class="rule-num" id="2.11.3.7" href="#2.11.3.7" data-depth="3">2.11.3.7</a> Barricade Assist Position. Specifically constructed wall type barricades, and objects (man- made or natural). Barricades can be placed on the FP in the competitor’s lane, making the competitor adopt alternative firing positions as the barricades and match instructions dictate. A sling, if fitted, may be used as an aid to steadying the rifle. The butt of the rifle is to be placed against the shoulder. The rifle is to be held with both hands, thereby maintaining complete control.
 
 <a class="rule-num" id="2.11.3.8" href="#2.11.3.8" data-depth="3">2.11.3.8</a> Transitioning. Transitioning usually occurs during a match when the practice has two different firing positions eg: firing a Deliberate 5 round match from Prone Unsupported to a 5 round Snap match in the Prone Supported position. During this time the rifle should remain pointing at the Target with the bolt to the rear and finger away from the trigger guard.
+
+!!! question "Open question for the Rules Committee"
+    Rule 16.3.2.4 says the rifle transitions with an empty case in the chamber and ***SAFE*** applied; this rule says with the bolt to the rear. Choose one rifle condition for both rules.
+
 
 <a class="rule-num" id="2.11.4" href="#2.11.4" data-depth="2">2.11.4</a> Distance Other Firing Positions May be Used. Other firing positions may be used. Kneeling, standing, sitting positions may only be used back to 600yds (549m). At 700yds (640m) and beyond all shooting must be conducted in the prone supported position, or from a bench. When using alternate positions, the muzzle must protrude over the forward edge as defined and must be well forward of the ears of neighbouring competitors.
 
@@ -296,7 +304,7 @@ part: "Part 1 — Safety and Control of Competitions"
 
 <a class="rule-num" id="2.12.3.1" href="#2.12.3.1" data-depth="3">2.12.3.1</a> Stop firing immediately if they suspect that the ammunition they are using is producing dangerous pressures or is malfunctioning in their rifle.
 
-<a class="rule-num" id="2.12.3.2" href="#2.12.3.2" data-depth="3">2.12.3.2</a> Draw the attention of the RO to the continued use of apparently dangerous ammunition by any competitor including himself.
+<a class="rule-num" id="2.12.3.2" href="#2.12.3.2" data-depth="3">2.12.3.2</a> Draw the attention of the RO to the continued use of apparently dangerous ammunition by any competitor including themselves.
 
 <a class="rule-num" id="2.12.3.3" href="#2.12.3.3" data-depth="3">2.12.3.3</a> The cumulative effect of cartridges producing excessive pressures can lead to rifle failure even in cases where one or more rounds have been discharged without apparent damage or danger.
 
